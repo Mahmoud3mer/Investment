@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&family=Roboto+Condensed:wght@400;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Quicksand', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: radial-gradient(#303b37, #1a1f1d);
+  color: #e1eeeb;
+  min-height: 100vh;
+}
+
+.app-header{
+  text-align: center;
+}
+
+.app-header img{
+  width: 6rem;
+  height: 6rem;
+}
+
+#app-header h1 {
+  font-size: 1.5rem;
+}
+
+.investment-calculator{
+  background: linear-gradient(180deg, #307e6c, #2b996d);
+  max-width: 40rem;
+  padding: 1rem;
+  margin: 1rem auto;
+  border-radius: 4px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: space-evenly;
+}
+
+
+.input-group label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-family: 'Roboto Condensed', sans-serif;
+  font-size: 0.6rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #76c0ae;
+  border-radius: 0.25rem;
+  background-color: transparent;
+  color: #c2e9e0;
+  font-size: 1rem;
+  outline: none;
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+.results{
+  display: flex;
+  justify-content: center;
+}
+.results table{
+  max-width: 50rem;
+  margin: 1rem auto;
+  padding: 1rem;
+  table-layout: fixed;
+  border-spacing: 1rem;
+  text-align: right;
+}
+
+.results thead {
+  font-size: 0.7rem;
+  color: #83e6c0;
+}
+
+.results tbody {
+  font-family: 'Roboto Condensed', sans-serif;
+  font-size: 0.85rem;
+  color: #c2e9e0;
+}
+
+.error{
+  color: #ff4d4d;
+  font-size: 0.8rem;
+  text-align: center;
+  margin-top: 1rem;
+}
